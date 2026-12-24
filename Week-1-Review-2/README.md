@@ -3,21 +3,28 @@
 ## Project
 Floorplan Optimisation of a Synchronous FIFO
 
+## Overview
+This review focuses on the RTL synthesis and physical-design implementation of a synchronous FIFO using the SKY130 PDK.
+
 ## Work Completed
 
-- Performed RTL synthesis using Yosys.
+### 1. Yosys Synthesis
 - Generated the technology-mapped Verilog netlist.
-- Analysed standard-cell statistics and synthesis area.
-- Generated the physical layout using the OpenROAD flow.
-- Prepared the GDSII layout for inspection using KLayout.
+- Analysed synthesis statistics and standard-cell information.
+
+### 2. OpenROAD Physical Design
+- Worked with the 3ns baseline physical-design run.
+- Examined the floorplanned and routed chip layout.
+- Inspected the timing path in the OpenROAD GUI.
+
+### 3. GDSII Output
+- Generated and collected the merged GDSII layout.
+- Prepared the final layout for physical-design inspection.
 
 ## Tools Used
-
 - Yosys
 - OpenROAD
-- KLayout
 - SKY130 PDK
 
 ## Configuration
-
-Baseline physical-design run with a 3ns clock period.
+3ns baseline clock-period configuration.
