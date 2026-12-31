@@ -1,0 +1,19 @@
+SYNTHESIS COMPARISON: 35% BASELINE VS 55% OPTIMISATION
+
+Metric                         35% Baseline       55% Optimisation
+Total cells                    443                432
+Chip area (um^2)               6183.4304          6175.9232
+Sequential area (um^2)         4369.1904          4369.1904
+Sequential area (%)            70.66              70.75
+Wires                          457                445
+Wire bits                      471                459
+
+Cell count reduction: 11
+Chip area reduction: 7.5072 um^2
+Percentage area reduction: approximately 0.1214%
+
+Timing:
+Setup WNS: +0.05 ns to +0.06 ns
+Setup TNS: 0.00 ns in both runs
+Hold violations: 0 in both runs
+Setup violations: 0 in both runs

@@ -1,0 +1,49 @@
+FLOORPLAN OPTIMISATION: FINAL COMPARISON
+Project: Synchronous FIFO
+Technology: SKY130HD
+Clock period: 3 ns
+Aspect ratio: 1
+
+1. SYNTHESIS RESULTS
+
+Metric                  35% Baseline       55% Optimisation
+Total cells             443                432
+Chip area (um^2)        6183.4304          6175.9232
+Sequential area (um^2)  4369.1904          4369.1904
+Wires                   457                445
+Wire bits               471                459
+
+2. FINAL TIMING RESULTS
+
+Metric                  35% Baseline       55% Optimisation
+WNS                     +0.05 ns           +0.06 ns
+TNS                     0.00 ns            0.00 ns
+Minimum clock period    2.95 ns            2.94 ns
+Setup violations        0                  0
+Hold violations         0                  0
+Max slew violations     0                  0
+Max fanout violations   0                  0
+Max capacitance errors  0                  0
+
+3. 55% ROUTING RESULTS
+
+Detailed routing: Completed
+Final detailed-routing violations: 0
+Antenna violations: 0
+Total wire length: 13693 um
+Total vias: 3754
+
+4. CONCLUSION
+
+The 55% utilisation run completed the physical-design flow.
+It achieved slightly better reported setup slack and minimum
+clock period than the 35% baseline.
+
+The synthesis reports show 11 fewer cells and a small reduction
+in reported chip area.
+
+The detailed-routing log reports zero final routing violations.
+
+The standalone DRC report is empty, and independent LVS
+verification has not yet been established. Therefore, these
+results should not be presented as complete DRC/LVS sign-off.
